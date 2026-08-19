@@ -1,0 +1,11 @@
+langchain-ollama 
+langchain-mcp-adapters
+langchain-groq
+mcp
+ipykernel
+langchain
+langgraph
+python-dotenv
+langchain-community
+langchain-core
+streamlit
